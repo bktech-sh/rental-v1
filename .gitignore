@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# agent tooling (local only, not project source)
+.agents/
+.claude/
+.codegraph/
+.mcp.json
+skills-lock.json
